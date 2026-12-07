@@ -13,7 +13,7 @@ Construire pas à pas un petit projet complet : scripts Linux, application web, 
 ## Avancement
 - [x] Installation de Linux (Ubuntu sous WSL)
 - [x] Bases de Linux : navigation, fichiers, permissions
-- [x] Bash : scripts d'automatisation,administration,administration linux et réseaux (bloc 3 a 5) 
+- [x] Bash : scripts d'automatisation,administration linux et réseaux (bloc 3 a 5) 
 - [ ] Python pour l'automatisation
 - [ ] Fondamentaux du cloud
 - [ ] Docker et CI/CD
