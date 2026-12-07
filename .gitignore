@@ -1,0 +1,7 @@
+*.key
+*.log
+*.pem
+id_ed25519*
+audit_*.txt
+rapport.txt
+notes/
