@@ -1,7 +1,9 @@
 *.key
 *.log
 *.pem
+*.pyc
 id_ed25519*
 audit_*.txt
 rapport.txt
 notes/
+_pycache_/
