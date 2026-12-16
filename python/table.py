@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-
+def table(n):
+    for i in range (1, 11):
+        print(f"{i} x {n} = {i*n}")
+        
 nombre = input ( "La table de multiplication de quel nombre voulez vous ?")
-n = int (nombre) 
-print (f"VOICI LA TABLE DE MULTIPLICATION DU NOMBRE {n}")
-compteur = 0
-while  compteur <= 10:
-      resultat = compteur * n
-      print  (f"on a  {compteur} x {n} = {resultat}")
-      compteur += 1
+a = int (nombre) 
+
+print(f"VOICI LA TABLE DE MULTIPLICATION DU NOMBRE {a}")
+table(a) 
+
