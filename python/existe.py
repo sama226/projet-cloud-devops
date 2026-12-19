@@ -11,9 +11,9 @@ for nom in sys.argv[1:]:
     if os.path.isfile(nom):
         print(f"{nom} : c'est un fichier")
     elif os.path.isdir(nom):
-        pass   # A COMPLETER : afficher que c'est un dossier
+        print(f"{nom} : c'est un dossier")
     elif os.path.exists(nom):
-        pass   # A COMPLETER : existe, ni fichier ordinaire ni dossier
+        print(f" {nom} : existe (ni fichier ordinaire ni dossier)")
     else:
         print(f"{nom} : n'existe pas")
         code = 1

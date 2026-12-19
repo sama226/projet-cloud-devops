@@ -8,9 +8,10 @@ if len(sys.argv) != 2:
 
 dossier = sys.argv[1]
 if not os.path.isdir(dossier):
-    pass   # A COMPLETER : message d'erreur puis sys.exit(1)
+    print(f"Erreur : {dossier} n'existe pas ou n'est pas un dossier")
+    sys.exit(1)
 
 elements = sorted(os.listdir(dossier))
 for nom in elements:
-    pass   # A COMPLETER : afficher "Fichier : " et le chemin complet (os.path.join)
+    print("Fichier :", os.path.join(dossier, nom))
 print(f"Nombre d'elements : {len(elements)}")
