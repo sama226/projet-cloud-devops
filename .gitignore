@@ -2,6 +2,7 @@
 *.log
 *.pem
 *.pyc
+audit_*.json
 id_ed25519*
 audit_*.txt
 rapport.txt
