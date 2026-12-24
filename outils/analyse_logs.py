@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+"""Affiche les 5 programmes qui écrivent le plus dans les dernières lignes du journal système."""
 import subprocess
 import sys
 
@@ -22,10 +23,12 @@ compteurs = {}
 for ligne in resultat.stdout.splitlines():
     mots = ligne.split()
     if len(mots) < 5:
-        continue
+        continue  # lignes sans programme, par exemple "-- Boot ... --"
+    # 5e mot : "chronyd[243]:" -> "chronyd"
     programme = mots[4].split("[")[0].rstrip(":")
-    compteurs[programme] = compteurs.get(programme, 0) + 1   # ce qu'il y avait deja (get, defaut 0) plus 1
+    compteurs[programme] = compteurs.get(programme, 0) + 1
 
 print(f"Analyse des {nombre} dernieres lignes")
 for programme in sorted(compteurs, key=compteurs.get, reverse=True)[:5]:
     print(f"{compteurs[programme]:5d}  {programme}")
+sys.exit(0)

@@ -50,6 +50,7 @@ rapport["erreurs"] = sortie.splitlines()
 chemin = os.path.expanduser(
     f"~/projet-cloud-devops/notes/audit_{datetime.now():%Y-%m-%d}.json"
 )
+osmakedirs(os.path.dirname(chemin), exist_ok=True)
 with open(chemin, "w") as f:
     json.dump(rapport, f, indent=2, ensure_ascii=False)
 os.chmod(chemin, 0o600)
